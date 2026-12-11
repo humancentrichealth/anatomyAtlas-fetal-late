@@ -1,0 +1,1543 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "FETAL-LATE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:fetal:human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2:r3",
+  "producer": "w83-p5-fetal-late-ga28-ga40-complete",
+  "memberKey": "outputs/human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.10d",
+  "scope": "Synthetic late fetal dissection with independent GA28, GA34 and GA40 male and female variants. Shows progressive cortical folding, separate lateral ventricular spaces and fourth ventricle–median outlet–cisterna magna continuity, pontocerebellar tract territory, patent tracheobronchial paths to paired saccular and early alveolar relief, foramen ovale flap passage, ductal arch and hepatic venous bypass, structurally unrelated sigmoid and rectum with retained meconium, separate testicular and ovarian descent, and distal femoral then proximal tibial ossification centers.",
+  "openScope": "Depths, developmental amplitude and trajectories are illustrative. Separate lateral ventricular bodies do not show every ventricular channel. Pontocerebellar constituents indicate territory and relative developmental stage, without resolving myelin sheaths or quantifying MRI signal. Lung figures show liquid-filled terminal acinar region and emerging recesses and omit native cellular septal microstructure and gas exchange. Vascular routes are verified within local whole-anatomy registrations. A sampled primary-scale alias is recorded separately. Finite arch and hepatic windows show named branch connections with synthetic terminal caps. Heart-to-arch continuity outside these local preparations, physiological flow, placental circulation, portal hepatic microcirculation and postnatal shunt closure are outside scope. The vascular and digestive roster term groups independently verified components whose morphologies and contents remain separate. Ovarian positions remain pelvic and illustrative, with no implied adult ovarian fossa. Synthetic epiphyseal visibility and limb posture do not determine gestational age, sex or diagnosis. Clinical use remains held pending qualified review.",
+  "reopenMatch": true,
+  "primarySha256": "65f31bbb1b9e45b0aeca4218634c00d67b6ac47ed494dc32157b05528ff210c8",
+  "threeViews": {
+    "front": {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/front-view-assumed.png",
+      "sha256": "de80f04be32012086da10ac9d6f1b8fa8452d921ee28eab3a70606340d72b6a3",
+      "bytes": 590929
+    },
+    "side": {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/side-view-assumed.png",
+      "sha256": "de2415f0b36970ecc78e7c7f02ecb16d1d91df6effa20cb6f82cc6af80bf63dd",
+      "bytes": 385117
+    },
+    "threeQuarter": {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/three-quarter-view-assumed.png",
+      "sha256": "fa5e25f2d2aebaaabed30420db18f16c7556e77f5a0c1584cc4b36a3bca9fb19",
+      "bytes": 589012
+    }
+  },
+  "strictHmc": {
+    "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave83\\fetal-late-ga28-ga40-complete-r3\\canonical\\strict\\human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.hmc",
+    "sha256": "43e771b67477713be502671a639900613187f28c3d21b9f3658d5e4ab09d2938",
+    "bytes": 45326639
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:development:fetal:human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2:r3#late-fetal-gyrified-ventricular-cisternal-csf-lumen": {
+      "mode": "enclosed",
+      "anatomicalConstituent": "csf",
+      "member": "outputs/sections/axial-pons-fourth-ventricle-cistern.json",
+      "sourceSha256": "1744c61163a8bcbf1cc9fb1f3f60332e59f1a3fc9150f123c581418cfd4e2b01",
+      "nativeFieldSha256": "913ee6ce29155a101d6caae5fd9a25f6ee864b55e6ca42ac4d041dad39d3eed1",
+      "genuineLumenTriangles": 1006,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-csf/export/csf.sdfb",
+          "sha256": "913ee6ce29155a101d6caae5fd9a25f6ee864b55e6ca42ac4d041dad39d3eed1",
+          "bytes": 218944
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-csf/export/csf.10d",
+          "sha256": "1744c61163a8bcbf1cc9fb1f3f60332e59f1a3fc9150f123c581418cfd4e2b01",
+          "bytes": 255232
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-csf/export/csf/control.json",
+          "sha256": "67d2571dc6ab5775360805d0f05afa51de476bd9d6ec690a3261f692cc4ad98d",
+          "bytes": 1456
+        },
+        "planeABCD": [
+          0.0,
+          1.0,
+          0.0,
+          -0.108
+        ],
+        "wallTriangles": 10356,
+        "qualifiedIntactTissueTriangles": null,
+        "rawLumenTriangles": 1006,
+        "trianglesWithAllVerticesInRealLumen": 1006,
+        "excludedBoundaryTriangles": 0,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 1006,
+            "centroidInsideRealFluid": 1006
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          165.8077914941
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/csf-native-proof.json",
+          "sha256": "473d8d71492f3d9ce11d48a20477e84073bda9bbd571a7f400f2364face3ac7e",
+          "bytes": 18426
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:development:fetal:human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2:r3#late-fetal-saccular-alveolar-tracheobronchial-lumen": {
+      "mode": "enclosed",
+      "anatomicalConstituent": "airway",
+      "member": "outputs/sections/coronal-carina-to-paired-terminal-acini.json",
+      "sourceSha256": "437ee2310d377bd0612456e5411e87048013565b81d6db7bf28ddb23cdc703b1",
+      "nativeFieldSha256": "f9fa180444dff5701718b91b54e5c9aed5f00cc94b27418bfb0d5a2ad38bc71a",
+      "genuineLumenTriangles": 2791,
+      "excludedBoundaryTriangles": 129,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-airway/export/airway.sdfb",
+          "sha256": "f9fa180444dff5701718b91b54e5c9aed5f00cc94b27418bfb0d5a2ad38bc71a",
+          "bytes": 193600
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-airway/export/airway.10d",
+          "sha256": "437ee2310d377bd0612456e5411e87048013565b81d6db7bf28ddb23cdc703b1",
+          "bytes": 274944
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-airway/export/airway/control.json",
+          "sha256": "8a15429dd482bf06825062439073add20f9e35964b61ebf4e5b8b44dba39421f",
+          "bytes": 1457
+        },
+        "planeABCD": [
+          0.0,
+          0.0,
+          1.0,
+          -0.006
+        ],
+        "wallTriangles": 5324,
+        "qualifiedIntactTissueTriangles": null,
+        "rawLumenTriangles": 2920,
+        "trianglesWithAllVerticesInRealLumen": 2791,
+        "excludedBoundaryTriangles": 129,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 2920,
+            "centroidInsideRealFluid": 2908
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          1411.0934495957501
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/airway-native-proof.json",
+          "sha256": "c9551434e908a490633b6384e9faab8ecdae83a4f9876a423e08d51488f4d9ae",
+          "bytes": 41326
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:development:fetal:human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2:r3#late-fetal-cardiovascular-shunt-and-digestive-lumen": {
+      "mode": "enclosed",
+      "anatomicalConstituent": "fo",
+      "member": "outputs/sections/offset-sagittal-interatrial-flap-and-throat.json",
+      "sourceSha256": "5eb904993dfc935699649a53174485679cfce51ce49356cae486c341c80a3ff0",
+      "nativeFieldSha256": "a9d50ccc01d7f9e9cec09b5244a968527a016b50039e6c9476da7b226114c4b6",
+      "genuineLumenTriangles": 1069,
+      "excludedBoundaryTriangles": 81,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-fo/export/fo.sdfb",
+          "sha256": "a9d50ccc01d7f9e9cec09b5244a968527a016b50039e6c9476da7b226114c4b6",
+          "bytes": 480448
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-fo/export/fo.10d",
+          "sha256": "5eb904993dfc935699649a53174485679cfce51ce49356cae486c341c80a3ff0",
+          "bytes": 543552
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-fo/export/fo/control.json",
+          "sha256": "c0e0a7a6764e65cc523c1f5630bb7719fd0c9d217ed1fda607d457cbdc7b3f38",
+          "bytes": 1460
+        },
+        "planeABCD": [
+          1.0,
+          0.0,
+          0.0,
+          -0.0004
+        ],
+        "wallTriangles": 26200,
+        "qualifiedIntactTissueTriangles": null,
+        "rawLumenTriangles": 1150,
+        "trianglesWithAllVerticesInRealLumen": 1069,
+        "excludedBoundaryTriangles": 81,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 1150,
+            "centroidInsideRealFluid": 1149
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          6.6467954639
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/fo-native-proof.json",
+          "sha256": "e29f3e3ae7e1ceffb5e32b2c198cc534e57de24f67619c0694cb4536305a8663",
+          "bytes": 20873
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "enclosed",
+          "anatomicalConstituent": "da",
+          "member": "outputs/sections/offset-sagittal-ductal-arch-and-isthmus.json",
+          "sourceSha256": "1d681de05d162bc62a9a1182247e46936357b70c2b52fe296d4972fe3d2681bc",
+          "nativeFieldSha256": "5d6d538b68b3f27a5951ed138fab7bd3cbde63f712516c34363b04e4abdda295",
+          "genuineLumenTriangles": 7589,
+          "excludedBoundaryTriangles": 149,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-da-rot13/export/da.sdfb",
+              "sha256": "5d6d538b68b3f27a5951ed138fab7bd3cbde63f712516c34363b04e4abdda295",
+              "bytes": 917056
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-da-rot13/export/da.10d",
+              "sha256": "1d681de05d162bc62a9a1182247e46936357b70c2b52fe296d4972fe3d2681bc",
+              "bytes": 972096
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-da-rot13/export/da/control.json",
+              "sha256": "759f2dac8266da99aa80de0c4cad1ac31a1e56b3464f5a16cc5b94dfd40d6d22",
+              "bytes": 1460
+            },
+            "planeABCD": [
+              1.0,
+              0.0,
+              0.0,
+              -0.0104
+            ],
+            "wallTriangles": 10542,
+            "qualifiedIntactTissueTriangles": null,
+            "rawLumenTriangles": 7738,
+            "trianglesWithAllVerticesInRealLumen": 7589,
+            "excludedBoundaryTriangles": 149,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 7738,
+                "centroidInsideRealFluid": 7728
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              48.423446390150005
+            ]
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/da-native-proof.json",
+              "sha256": "64a007baca921992f197814071647ec54859260ec7b8c30d1397611d8b218b09",
+              "bytes": 195191
+            }
+          ]
+        },
+        {
+          "mode": "enclosed",
+          "anatomicalConstituent": "dv",
+          "member": "outputs/sections/coronal-umbilical-ductal-caval-junction.json",
+          "sourceSha256": "8f936e15230825b7646e5862349ef8ca9f39cc9200186ad8a246ea83bb960d46",
+          "nativeFieldSha256": "f0995cff5d827e6ebef206922003bc41afafbd1f96a0ffdb170c8d8b3a8fea95",
+          "genuineLumenTriangles": 1232,
+          "excludedBoundaryTriangles": 12,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-dv/export/dv.sdfb",
+              "sha256": "f0995cff5d827e6ebef206922003bc41afafbd1f96a0ffdb170c8d8b3a8fea95",
+              "bytes": 697024
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-dv/export/dv.10d",
+              "sha256": "8f936e15230825b7646e5862349ef8ca9f39cc9200186ad8a246ea83bb960d46",
+              "bytes": 730432
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-dv/export/dv/control.json",
+              "sha256": "e15120fc3329a35a982c648e8a545033c92d1f5d474c2c663d08d180c0114d64",
+              "bytes": 1459
+            },
+            "planeABCD": [
+              0.0,
+              0.0,
+              1.0,
+              -0.0242
+            ],
+            "wallTriangles": 17770,
+            "qualifiedIntactTissueTriangles": null,
+            "rawLumenTriangles": 1244,
+            "trianglesWithAllVerticesInRealLumen": 1232,
+            "excludedBoundaryTriangles": 12,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 1244,
+                "centroidInsideRealFluid": 1242
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              6.8707366853
+            ]
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/dv-native-proof.json",
+              "sha256": "d3506a1a89b1570cbf762ec7f570137b431f184911f0ee497d1d1bb2eefdc615",
+              "bytes": 102625
+            }
+          ]
+        },
+        {
+          "mode": "enclosed",
+          "anatomicalConstituent": "bowel",
+          "member": "outputs/sections/offset-sagittal-distal-colon-retained-meconium.json",
+          "sourceSha256": "7e066bf34c231b87783f8596c04f0b8890e833d646364b8e784dcf0f43873af8",
+          "nativeFieldSha256": "4b748daf9c6aa985c29724bbcd0e910ee8f21c00c7dd2fc23840d81042774f79",
+          "genuineLumenTriangles": 3600,
+          "excludedBoundaryTriangles": 130,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-bowel/export/bowel.sdfb",
+              "sha256": "4b748daf9c6aa985c29724bbcd0e910ee8f21c00c7dd2fc23840d81042774f79",
+              "bytes": 207424
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-bowel/export/bowel.10d",
+              "sha256": "7e066bf34c231b87783f8596c04f0b8890e833d646364b8e784dcf0f43873af8",
+              "bytes": 240576
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-bowel/export/bowel/control.json",
+              "sha256": "07c312a36a1f4daf8ef9956cb43f77a28def2c0d03c2892105d9563edc218c4a",
+              "bytes": 1456
+            },
+            "planeABCD": [
+              1.0,
+              0.0,
+              0.0,
+              -0.003
+            ],
+            "wallTriangles": 6296,
+            "qualifiedIntactTissueTriangles": null,
+            "rawLumenTriangles": 3730,
+            "trianglesWithAllVerticesInRealLumen": 3600,
+            "excludedBoundaryTriangles": 130,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 3730,
+                "centroidInsideRealFluid": 3728
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              706.8849130078
+            ]
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/bowel-native-proof.json",
+              "sha256": "27febc75a76c615534d9f80a293afd4e870f42a8f186a32d1eddb0651f56c631",
+              "bytes": 28047
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "midsagittal-ga28-to-ga40-brainstem-thorax-abdomen": {
+      "member": "outputs/history/unscored-exact-primary/midsagittal-ga28-to-ga40-brainstem-thorax-abdomen.json",
+      "planeABCD": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceSha256": "65f31bbb1b9e45b0aeca4218634c00d67b6ac47ed494dc32157b05528ff210c8",
+      "activeTissueMember": "outputs/controls/midsagittal-ga28-to-ga40-brainstem-thorax-abdomen.10d",
+      "reason": "Exact whole-model cardinal field is archived. The visitor tissue-only section preserves the actual plane. Individual native regional controls use independently verified volume labels."
+    },
+    "coronal-late-fetal-gyrified-brain-and-saccular-lungs": {
+      "member": "outputs/history/unscored-exact-primary/coronal-late-fetal-gyrified-brain-and-saccular-lungs.json",
+      "planeABCD": [
+        0,
+        0,
+        1,
+        -0.006
+      ],
+      "sourceSha256": "65f31bbb1b9e45b0aeca4218634c00d67b6ac47ed494dc32157b05528ff210c8",
+      "activeTissueMember": "outputs/controls/coronal-late-fetal-gyrified-brain-and-saccular-lungs.10d",
+      "reason": "Exact whole-model cardinal field is archived. The visitor tissue-only section preserves the actual plane. Individual native regional controls use independently verified volume labels."
+    },
+    "axial-late-fetal-pelvic-gonadal-descent": {
+      "member": "outputs/history/unscored-exact-primary/axial-late-fetal-pelvic-gonadal-descent.json",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        0.071
+      ],
+      "sourceSha256": "65f31bbb1b9e45b0aeca4218634c00d67b6ac47ed494dc32157b05528ff210c8",
+      "activeTissueMember": "outputs/controls/axial-late-fetal-pelvic-gonadal-descent.10d",
+      "reason": "Exact whole-model cardinal field is archived. The visitor tissue-only section preserves the actual plane. Individual native regional controls use independently verified volume labels."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/airway_junction.py",
+      "sha256": "4cfff5c23becd4ed1f352d5c44165a980041fcc981f6dff3f48fa8917f45fd7e",
+      "bytes": 3895
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/author.py",
+      "sha256": "0c3d4c3791d187ea3dfcd7867ed1b818544dbd7fc33bb6af2b82bb691aac7ef2",
+      "bytes": 8666
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/airway-native-proof.json",
+      "sha256": "c9551434e908a490633b6384e9faab8ecdae83a4f9876a423e08d51488f4d9ae",
+      "bytes": 41326
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/bowel-native-proof.json",
+      "sha256": "27febc75a76c615534d9f80a293afd4e870f42a8f186a32d1eddb0651f56c631",
+      "bytes": 28047
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/canonical-pack.vibe",
+      "sha256": "a487447b537d0337eeb39b7139ede4b3fd506cd36f33ba1d7b61a3b69cbae777",
+      "bytes": 14277
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls/produce.log",
+      "sha256": "505233817b3bae45b100dcb06c4b2f184fc00a98410a41356553f947561f4cbb",
+      "bytes": 189
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls/source.vibe",
+      "sha256": "d057bd76edaa5edb8d2138d7f002b75e10b49cca1bbef3d70875adbcd7e881ed",
+      "bytes": 656351
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls-tissue/export/axial-late-fetal-pelvic-gonadal-descent.10d",
+      "sha256": "ea799426a91c9c9b64e24d8f32a764508a5f1e5f304e16a347f8152455277819",
+      "bytes": 35392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls-tissue/export/coronal-late-fetal-gyrified-brain-and-saccular-lungs.10d",
+      "sha256": "62bf41f20466bf5f2cf46d41f4d18a9bae885c70936fa3d6e72e4b40f7672ceb",
+      "bytes": 154560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls-tissue/export/midsagittal-ga28-to-ga40-brainstem-thorax-abdomen.10d",
+      "sha256": "99a7c3903d950a965501fb5c23c9674a4f9c081c611d7e9451d2323826780e3d",
+      "bytes": 190016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls-tissue/produce.log",
+      "sha256": "d1c5655e0adc2e0baa0100922bf8178e54a8609ff109dea9d9b106d970015d48",
+      "bytes": 369
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls-tissue/source-leaf.hmc",
+      "sha256": "75e62f4b74654697348cafc19246bc93a01dd8758ecd6c37fccaafb0e56b0dd0",
+      "bytes": 1064280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/controls-tissue/source.vibe",
+      "sha256": "569f24cf4d8b2edf5d4fc78c85af5fb1d3c040dbbbb4dc60046ccc3120e67f68",
+      "bytes": 654689
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/csf-native-proof.json",
+      "sha256": "473d8d71492f3d9ce11d48a20477e84073bda9bbd571a7f400f2364face3ac7e",
+      "bytes": 18426
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/da-native-proof.json",
+      "sha256": "64a007baca921992f197814071647ec54859260ec7b8c30d1397611d8b218b09",
+      "bytes": 195191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/developmental-material-and-route-scope.json",
+      "sha256": "56a5d6946bbb3fa51ae4071c1b499c9c411afa5c4e0b8737e44d02152057aca8",
+      "bytes": 68558
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/dv-native-proof.json",
+      "sha256": "d3506a1a89b1570cbf762ec7f570137b431f184911f0ee497d1d1bb2eefdc615",
+      "bytes": 102625
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/element.compile.log",
+      "sha256": "1919ff0b01ada1c3637f37d1c54ffcc22df0c3d1825393e460bb0982dda6070c",
+      "bytes": 836
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/element.n3",
+      "sha256": "81827df7764860e30f671817380748efb3d177aa8f3391883470619b4e11bd8f",
+      "bytes": 25234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/element.q42",
+      "sha256": "5e111949ee0113d8f90f3fd91d8ec86fd2979dbf79dc2aa298c5b4a07eee4f93",
+      "bytes": 7954
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/element.shacl.ttl",
+      "sha256": "cbe4a3ba9e23d2952b5ff670ec7b94b1cd525d8acad9567608d60682172d10bd",
+      "bytes": 779
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/element.shex",
+      "sha256": "4f12d37b2a4636530dadce15613435788602c0b12a6e1b28fb388abaa2daeb16",
+      "bytes": 265
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/exact/export/axial-late-fetal-pelvic-gonadal-descent.json",
+      "sha256": "7cb38e506db122ede63de9d3cefae5c13bd82fcf1cc2b066a29cf808ddd87bc3",
+      "bytes": 1449
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/exact/export/coronal-late-fetal-gyrified-brain-and-saccular-lungs.json",
+      "sha256": "d4374e268ac7a36d593de92709b62f03f2ceb234bff5ac3f68fc1bfc05113e81",
+      "bytes": 1074
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/exact/export/midsagittal-ga28-to-ga40-brainstem-thorax-abdomen.json",
+      "sha256": "e615f83b1eed99a5377cda7b75247192eafd0e9710d2c16f0ffe5ac253f3a3ec",
+      "bytes": 1452
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/exact/produce.log",
+      "sha256": "941f1f0e48692902818374130c6d324bcafc71129e142d67a673fe5ee0c9b6b9",
+      "bytes": 349
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/exact/source-leaf.hmc",
+      "sha256": "146707ef05935273393b07c1b1f726a3946516766c2c2540263a307a068f619c",
+      "bytes": 793059
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/exact/source.vibe",
+      "sha256": "9e0c38bcf3e1386fe9aff43d49163b96cd7a124e22169de6ae9eb0185741756a",
+      "bytes": 903
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave83\\fetal-late-ga28-ga40-complete-r3\\canonical\\export\\human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.10d",
+      "sha256": "65f31bbb1b9e45b0aeca4218634c00d67b6ac47ed494dc32157b05528ff210c8",
+      "bytes": 758528
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave83\\fetal-late-ga28-ga40-complete-r3\\canonical\\export\\human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.sdfb",
+      "sha256": "5aae066bd8f252324449f5d6dd9feec354beee3bcbe71f65594527feeca519a4",
+      "bytes": 383680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/fo-native-proof.json",
+      "sha256": "e29f3e3ae7e1ceffb5e32b2c198cc534e57de24f67619c0694cb4536305a8663",
+      "bytes": 20873
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/heartbeat.txt",
+      "sha256": "5dcf9666e7a6fba87bbd1788f8b0fabdaace82ebf69670074edbd883f610a30f",
+      "bytes": 150
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave83\\fetal-late-ga28-ga40-complete-r3\\canonical\\human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.compile.log",
+      "sha256": "10a3c6ad9ad96165658df149f7f2327771356cc0cd0f7519d0fa2aafdc80ccb7",
+      "bytes": 1265
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.hmc",
+      "sha256": "43e771b67477713be502671a639900613187f28c3d21b9f3658d5e4ab09d2938",
+      "bytes": 45326639
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.html",
+      "sha256": "5bacf7f854d5c7be71741bb6bfbce7d5a053e67d8b1800aae71eb274515280e9",
+      "bytes": 38141920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.q42",
+      "sha256": "fa410b40a74a375dee2b5cd17e30c5eff215b95abc140b7f203c9ee046c5042a",
+      "bytes": 7954
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/manifest.q42.yaml",
+      "sha256": "04d05598a0ec8f82f360d03200120f5cd848692f2c827191df4d60bbe151ed2f",
+      "bytes": 1380
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/native-model-validation.json",
+      "sha256": "0460d0b9c0708e94548f3200d1cda3412cd1e9b445e77dd11a858f911da29d0f",
+      "bytes": 3858
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/native-vault-readback.json",
+      "sha256": "e9ecb092584999b4b453c3bc4ac0e31213056ed77b543514d960f57c2983b67f",
+      "bytes": 24425
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/native-verify.json",
+      "sha256": "5b8d15239747b6c86e284fd5b3770fdfdc83b4f65d35bd9208bac06f4d18541c",
+      "bytes": 4970
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/pack.log",
+      "sha256": "22b42edd7dada7c47d96ddedd781b9bcad1646224995df8d2d17f0167aa91018",
+      "bytes": 730
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/parameter-ledger.json",
+      "sha256": "fbe045a79268578eac13ddcba7f5dc8d67dd386462473b773e6ded9699da270c",
+      "bytes": 2674
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "de80f04be32012086da10ac9d6f1b8fa8452d921ee28eab3a70606340d72b6a3",
+      "bytes": 590929
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview/index.html",
+      "sha256": "d4f4e1e0e5c29efe313563177e564162f058a611653078b70244f7af9bfcd3d0",
+      "bytes": 2110171
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview/review-receipt.json",
+      "sha256": "052ff4366d04e67c8410d74ef15613d9c5ea6de2f02069ac4a793bfa5a8b292f",
+      "bytes": 4139
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "de2415f0b36970ecc78e7c7f02ecb16d1d91df6effa20cb6f82cc6af80bf63dd",
+      "bytes": 385117
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "fa5e25f2d2aebaaabed30420db18f16c7556e77f5a0c1584cc4b36a3bca9fb19",
+      "bytes": 589012
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/front-view-assumed.png",
+      "sha256": "de80f04be32012086da10ac9d6f1b8fa8452d921ee28eab3a70606340d72b6a3",
+      "bytes": 590929
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/index.html",
+      "sha256": "761625ad402fc605f865cdea53077f44f571ebf8836e7b172a327c8184a94e0e",
+      "bytes": 2110138
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/review-receipt.json",
+      "sha256": "70cdd1d0d623cc77754769077e0409d22c8d4c0029686ddfdc5855d06019cfd7",
+      "bytes": 4130
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/side-view-assumed.png",
+      "sha256": "de2415f0b36970ecc78e7c7f02ecb16d1d91df6effa20cb6f82cc6af80bf63dd",
+      "bytes": 385117
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview-selected/three-quarter-view-assumed.png",
+      "sha256": "fa5e25f2d2aebaaabed30420db18f16c7556e77f5a0c1584cc4b36a3bca9fb19",
+      "bytes": 589012
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/preview.log",
+      "sha256": "237a0e9923369ba7ed4471ad06924557a6caf07082b613d94eb01738eec5d816",
+      "bytes": 137
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave83\\fetal-late-ga28-ga40-complete-r3\\canonical\\primary\\export\\human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.10d",
+      "sha256": "65f31bbb1b9e45b0aeca4218634c00d67b6ac47ed494dc32157b05528ff210c8",
+      "bytes": 758528
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave83\\fetal-late-ga28-ga40-complete-r3\\canonical\\primary\\export\\human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.sdfb",
+      "sha256": "5aae066bd8f252324449f5d6dd9feec354beee3bcbe71f65594527feeca519a4",
+      "bytes": 383680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/primary/produce.log",
+      "sha256": "c48cac9b3dd61fdcd1333a5a81b6531978c964e931a7e0df28a43d0df095315a",
+      "bytes": 353
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/primary/source-leaf.hmc",
+      "sha256": "d080dc577a5247ab8bd6e99a9b04116523aff50b48a89699533ca714f4e54735",
+      "bytes": 1824706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/primary/source.vibe",
+      "sha256": "d2d55fd42a8552a6b937ffd9de1af0cebfeb3c6fcf389078b2ae66e3e7045a29",
+      "bytes": 660485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/source-register.json",
+      "sha256": "e18b24d698ec92e6bb39518d8c9e8627b86707eaf2334384743dae2936f6bb71",
+      "bytes": 7749
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/spatial-rules.n3",
+      "sha256": "9992f8b09090868e4eca47b38b2fbede5bd8ce42d6b2641a05a777c637cbf2ee",
+      "bytes": 479
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/species.md",
+      "sha256": "a62ab64fbd1b86d10302dd4563fe5f9c5cff792927e0f3ee9e8be33622274c66",
+      "bytes": 1921
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/stage-native-proof.json",
+      "sha256": "c40f175065eb83dd4790bf35a60a988b179c4837972a4e2d57c1be3dd39587dd",
+      "bytes": 203183
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave83\\fetal-late-ga28-ga40-complete-r3\\canonical\\strict\\human-late-fetal-ga28-to-ga40-gyrified-cortex-saccular-alveolar-lungs-fetal-circulatory-shunts-gonadal-descent-and-epiphyseal-ossification-series-skl2.hmc",
+      "sha256": "43e771b67477713be502671a639900613187f28c3d21b9f3658d5e4ab09d2938",
+      "bytes": 45326639
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/strict-members.json",
+      "sha256": "75f51d33f4a5f801ac643930e48b0aee30193c4e8a307955c0e88f5bf542197f",
+      "bytes": 31524
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/strict.log",
+      "sha256": "388bb7b05a6a1981390e5b694e357420d8d161d8b70a4df335a85f15113a56e7",
+      "bytes": 492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/development.py",
+      "sha256": "4738da5a3879e7a7ce9c491f252797c3d09bfffdba7478ab9ac9d10890c6de45",
+      "bytes": 4988
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/evidence.py",
+      "sha256": "8c3ec789989dc4bf752beddc49a7d905eb119cd8afc525f6a07eeb6f1b1838a0",
+      "bytes": 8259
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/exact.py",
+      "sha256": "c95f5cd729ad7a642dcdda4f50fe3c9684aff8f95f8ab99538022327911a8d2b",
+      "bytes": 987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/lineage67.py",
+      "sha256": "36fc0efff27c0c841b052acbba11d9f1b442d33dfcf262528b59d7836292004c",
+      "bytes": 62042
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/aortopulmonary-arch.10d",
+      "sha256": "4a6b466aaa09531662e07712007678b88a1f34f75e2d9f34b50a421f9920e7a3",
+      "bytes": 52672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/complete-stage.10d",
+      "sha256": "3a35b26a08ca914e6cdce9228f2ac0ce16fad086449d525569be8753cff5a596",
+      "bytes": 346624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/gastrointestinal.10d",
+      "sha256": "8a451529a8a1dc88ff92c83a21d2450048d1e288b84c36291eb839dcd4cef0fe",
+      "bytes": 27648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/heart.10d",
+      "sha256": "987acbcc510ab1b896106f43df2a8e4a60d4f98cc32dc55c32ba44e80737eca1",
+      "bytes": 61888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/left-cerebrum.10d",
+      "sha256": "021f9f520b6cf090ce338f425580a8f1ee8f4d38d77b5f23834a337ae2923d1a",
+      "bytes": 24512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/left-flexed-leg.10d",
+      "sha256": "14c4f769445a3b010c0b4459c13233fc3a8d4cff993ba0504cdff9e62963a159",
+      "bytes": 16640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/left-lateral-ventricle.10d",
+      "sha256": "2b75130efc4b36d791fdca209aa079db229ad5c452bed3461ee727e2c9fcb0b5",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/left-ovary.10d",
+      "sha256": "d4ef25d466314275944c7044f252dfe5094460555fbd9a53d23d17cc04da0e66",
+      "bytes": 5440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/left-pontocerebellar-tract.10d",
+      "sha256": "5513b8dc4e06309a7791c76c9f4ee52b48bbdd433fe02429ca06305e8aee11b8",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/liver.10d",
+      "sha256": "3a5fabe59fc60479194fc664872a3aa2f328bfa68539251aef824b9da4f47a56",
+      "bytes": 31552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/posterior-fossa.10d",
+      "sha256": "2204dacc8cb557bd9dc4bab3fcbe4f3afed7a3d42b011fbf458e786bf8685851",
+      "bytes": 34816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/pulmonary-lobes.10d",
+      "sha256": "cf9c82c7904bcf34bc6014983bc1fe79857e5d45a0a352c6caf63bb2101f70f9",
+      "bytes": 78208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/right-cerebrum.10d",
+      "sha256": "0fbbfa8aacfb17d9393fc4a28d8de1414205e435c43a70e4d6fdf42701ba81c1",
+      "bytes": 24832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/right-flexed-leg.10d",
+      "sha256": "ed5784e322f8c8b2c80d728d660e29526a734f2bc68cc77f7187010484d4ae27",
+      "bytes": 16064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/right-lateral-ventricle.10d",
+      "sha256": "e8d4bf98abf2ca24bc7d1b11a00d3f8a6b5ed0d3f5175b202b7650eaa72712c8",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/right-ovary.10d",
+      "sha256": "967e939da2966ca3acd2e6cfcacad1e6da9bd496137e93c1dfd80d532e54c141",
+      "bytes": 5440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/export/right-pontocerebellar-tract.10d",
+      "sha256": "cd8c9059797a283af3545dfce9413f0c4d736afd0c4450bb931b6894c5dd0aa9",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-female/source.vibe",
+      "sha256": "c22b76fdb4ef5bbf4fadc2fe47602bdefad2bb1d49d4d4078c2047853ee7e8af",
+      "bytes": 647755
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/aortopulmonary-arch.10d",
+      "sha256": "4a6b466aaa09531662e07712007678b88a1f34f75e2d9f34b50a421f9920e7a3",
+      "bytes": 52672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/complete-stage.10d",
+      "sha256": "f4ce1754b7d75a8fc224c497c34f595cc35be3372fa0b91e29b94062cbc718fa",
+      "bytes": 345472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/gastrointestinal.10d",
+      "sha256": "8a451529a8a1dc88ff92c83a21d2450048d1e288b84c36291eb839dcd4cef0fe",
+      "bytes": 27648
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/heart.10d",
+      "sha256": "987acbcc510ab1b896106f43df2a8e4a60d4f98cc32dc55c32ba44e80737eca1",
+      "bytes": 61888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/left-cerebrum.10d",
+      "sha256": "021f9f520b6cf090ce338f425580a8f1ee8f4d38d77b5f23834a337ae2923d1a",
+      "bytes": 24512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/left-flexed-leg.10d",
+      "sha256": "14c4f769445a3b010c0b4459c13233fc3a8d4cff993ba0504cdff9e62963a159",
+      "bytes": 16640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/left-lateral-ventricle.10d",
+      "sha256": "2b75130efc4b36d791fdca209aa079db229ad5c452bed3461ee727e2c9fcb0b5",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/left-pontocerebellar-tract.10d",
+      "sha256": "5513b8dc4e06309a7791c76c9f4ee52b48bbdd433fe02429ca06305e8aee11b8",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/left-testis.10d",
+      "sha256": "7eb554d1dd100a8b92699b681e9d0569785eac9953a42cb394714801611eaa7e",
+      "bytes": 4864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/liver.10d",
+      "sha256": "3a5fabe59fc60479194fc664872a3aa2f328bfa68539251aef824b9da4f47a56",
+      "bytes": 31552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/posterior-fossa.10d",
+      "sha256": "2204dacc8cb557bd9dc4bab3fcbe4f3afed7a3d42b011fbf458e786bf8685851",
+      "bytes": 34816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/pulmonary-lobes.10d",
+      "sha256": "cf9c82c7904bcf34bc6014983bc1fe79857e5d45a0a352c6caf63bb2101f70f9",
+      "bytes": 78208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/right-cerebrum.10d",
+      "sha256": "0fbbfa8aacfb17d9393fc4a28d8de1414205e435c43a70e4d6fdf42701ba81c1",
+      "bytes": 24832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/right-flexed-leg.10d",
+      "sha256": "ed5784e322f8c8b2c80d728d660e29526a734f2bc68cc77f7187010484d4ae27",
+      "bytes": 16064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/right-lateral-ventricle.10d",
+      "sha256": "e8d4bf98abf2ca24bc7d1b11a00d3f8a6b5ed0d3f5175b202b7650eaa72712c8",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/right-pontocerebellar-tract.10d",
+      "sha256": "cd8c9059797a283af3545dfce9413f0c4d736afd0c4450bb931b6894c5dd0aa9",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/export/right-testis.10d",
+      "sha256": "a22a7c9cddceccde09c63c88f9d91e806bc438cba0daf01f64ac831c2016ae7d",
+      "bytes": 4864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/28-male/source.vibe",
+      "sha256": "ad5eaf8c7899e561f185ae1da3830b8d69920ee9de8f62b7e9fd081ac7df793a",
+      "bytes": 638836
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/aortopulmonary-arch.10d",
+      "sha256": "7560835cd6649b7104094c1eaaca3099e99e636f0745a3b1741f4180ec663070",
+      "bytes": 53440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/complete-stage.10d",
+      "sha256": "8bc002d461ff76ebb51049e18322debf22a6c39ddb9d765b89b07cecfb605800",
+      "bytes": 358080
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/gastrointestinal.10d",
+      "sha256": "2fcdd6d7e1146827eca11431d9d1b210de45883a9b1341b547e9fc608cf6f635",
+      "bytes": 31424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/heart.10d",
+      "sha256": "ffec4f85c1bcc386c4c2ed19778508ce567add4949f72d389d11fbcf47013cdf",
+      "bytes": 61888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/left-cerebrum.10d",
+      "sha256": "df70af7fda13a9cd0a3da869fccc5960b9032e4cb8bf72a21caa56732328b034",
+      "bytes": 24256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/left-distal-femoral-center.10d",
+      "sha256": "e5da6c8c1d54cd86f6465eeb7c8d6da1be79c256e70fa2903f83625cbd3d9275",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/left-flexed-leg.10d",
+      "sha256": "944e3f493dad79db651e2d2c6afffe4d689c5f3d9458db0968f530e5f76513d0",
+      "bytes": 14720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/left-lateral-ventricle.10d",
+      "sha256": "ea0453c50c6765df8d029d4e4866c8b2eafc6a0eba05dea24687ae6c09592a92",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/left-ovary.10d",
+      "sha256": "4d880ac3409a5ea5081cf9f5633193172620089671b3d7f3797fa3d4d44ba4dc",
+      "bytes": 5440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/left-pontocerebellar-tract.10d",
+      "sha256": "c903a90a5d904ae8406322caa8df3ac8e29cb93567aad6c6afda5881f24acd62",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/liver.10d",
+      "sha256": "7d83d6696ac7218621d12c49f96e737dd4b0e05ada49a8e865e66f4a882c7cc6",
+      "bytes": 32000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/posterior-fossa.10d",
+      "sha256": "50f128d3fdeea8ab8753f141f936202ed93238406622e68cdf814d09f6a9c957",
+      "bytes": 33472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/pulmonary-lobes.10d",
+      "sha256": "4422882526b2d5b3b8b483bca57de27e162c0cec3ab8b2fa2702bbcc2578c4ad",
+      "bytes": 78272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/right-cerebrum.10d",
+      "sha256": "e9d1dd31e92564bda9ef6ee9c12f62e3449e1c63ade9f0e74c072572f4c243a8",
+      "bytes": 25344
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/right-distal-femoral-center.10d",
+      "sha256": "7b488e096de97bf3b2a3a65adccae6b74fe51f49ae70266f480a567630ddbdc3",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/right-flexed-leg.10d",
+      "sha256": "b1a70960d6147a272e72fceb22cc8c720db0e3ae854fdb43aa370da2df519154",
+      "bytes": 14720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/right-lateral-ventricle.10d",
+      "sha256": "5d5e5a3a2f1ba82da0e3767d646c547cc8727e387bf1233dcec45121eb24c0da",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/right-ovary.10d",
+      "sha256": "2f1950a047ef3c9e1054de4667ab934cb128955fc2056d5f7f2b9b852abbb706",
+      "bytes": 5440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/export/right-pontocerebellar-tract.10d",
+      "sha256": "1e2fd9a7afeb7e8a5172e89ad1028dc802d0a257aef5e0a385bc131716b1655d",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-female/source.vibe",
+      "sha256": "607bd28ef90eab2be452a8554e374b621fd88bf482caa33ae03694f30f9d560c",
+      "bytes": 684760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/aortopulmonary-arch.10d",
+      "sha256": "7560835cd6649b7104094c1eaaca3099e99e636f0745a3b1741f4180ec663070",
+      "bytes": 53440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/complete-stage.10d",
+      "sha256": "0bbe5c9ae62cd1876bd7cab004a3a637bd59511359e1b2cd760d22691b5522cb",
+      "bytes": 356928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/gastrointestinal.10d",
+      "sha256": "2fcdd6d7e1146827eca11431d9d1b210de45883a9b1341b547e9fc608cf6f635",
+      "bytes": 31424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/heart.10d",
+      "sha256": "ffec4f85c1bcc386c4c2ed19778508ce567add4949f72d389d11fbcf47013cdf",
+      "bytes": 61888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/left-cerebrum.10d",
+      "sha256": "df70af7fda13a9cd0a3da869fccc5960b9032e4cb8bf72a21caa56732328b034",
+      "bytes": 24256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/left-distal-femoral-center.10d",
+      "sha256": "e5da6c8c1d54cd86f6465eeb7c8d6da1be79c256e70fa2903f83625cbd3d9275",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/left-flexed-leg.10d",
+      "sha256": "944e3f493dad79db651e2d2c6afffe4d689c5f3d9458db0968f530e5f76513d0",
+      "bytes": 14720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/left-lateral-ventricle.10d",
+      "sha256": "ea0453c50c6765df8d029d4e4866c8b2eafc6a0eba05dea24687ae6c09592a92",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/left-pontocerebellar-tract.10d",
+      "sha256": "c903a90a5d904ae8406322caa8df3ac8e29cb93567aad6c6afda5881f24acd62",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/left-testis.10d",
+      "sha256": "207c777f9208debd8d0472ff2d9272b1a65f2ac6879350840d86aa19c7531607",
+      "bytes": 4864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/liver.10d",
+      "sha256": "7d83d6696ac7218621d12c49f96e737dd4b0e05ada49a8e865e66f4a882c7cc6",
+      "bytes": 32000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/posterior-fossa.10d",
+      "sha256": "50f128d3fdeea8ab8753f141f936202ed93238406622e68cdf814d09f6a9c957",
+      "bytes": 33472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/pulmonary-lobes.10d",
+      "sha256": "4422882526b2d5b3b8b483bca57de27e162c0cec3ab8b2fa2702bbcc2578c4ad",
+      "bytes": 78272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/right-cerebrum.10d",
+      "sha256": "e9d1dd31e92564bda9ef6ee9c12f62e3449e1c63ade9f0e74c072572f4c243a8",
+      "bytes": 25344
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/right-distal-femoral-center.10d",
+      "sha256": "7b488e096de97bf3b2a3a65adccae6b74fe51f49ae70266f480a567630ddbdc3",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/right-flexed-leg.10d",
+      "sha256": "b1a70960d6147a272e72fceb22cc8c720db0e3ae854fdb43aa370da2df519154",
+      "bytes": 14720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/right-lateral-ventricle.10d",
+      "sha256": "5d5e5a3a2f1ba82da0e3767d646c547cc8727e387bf1233dcec45121eb24c0da",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/right-pontocerebellar-tract.10d",
+      "sha256": "1e2fd9a7afeb7e8a5172e89ad1028dc802d0a257aef5e0a385bc131716b1655d",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/export/right-testis.10d",
+      "sha256": "20444b23fbeb24b2af09f5bf164ba8264d9b0e19ea530a7282145b46ef907265",
+      "bytes": 4864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/34-male/source.vibe",
+      "sha256": "522b3a515db4da92b18d0f7b82dc8b3c917d3d2222677e65cfe37799ba11ecce",
+      "bytes": 675693
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/aortopulmonary-arch.10d",
+      "sha256": "c7ec8d429b440060093a1597eabaac32e4f512e238956764d25b312e7bee29a6",
+      "bytes": 53760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/complete-stage.10d",
+      "sha256": "0e666f0b7a848839a5659f78662f6b09badeced426960498ebc8b867cee40d41",
+      "bytes": 368576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/gastrointestinal.10d",
+      "sha256": "cc714533e5d81c9d8cd8d2f2d131ec31ff0abbf6d15bfbbbe355a92cd5ad63c3",
+      "bytes": 31936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/heart.10d",
+      "sha256": "b5fc857d803419e34913873aa34934f879dfbd6fd5cc6765a275dcb68f71a88e",
+      "bytes": 61888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/left-cerebrum.10d",
+      "sha256": "fae9b8c90562693b9f8674255408b9cd808251209bda19e915f97d7782ee1339",
+      "bytes": 21824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/left-distal-femoral-center.10d",
+      "sha256": "9c404cd368bbffdd2abda37ce7e0ff8d57df1e4c59cfff265b7323059c6155c8",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/left-flexed-leg.10d",
+      "sha256": "ba02dcd5b86347ad43ef1018e78755620068df8be699629e18c8d26f14eed4ac",
+      "bytes": 16064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/left-lateral-ventricle.10d",
+      "sha256": "914c3c47de7aa9fdf6544c7036d2ff28f3dba376790b3b7d8a47b0d5d49ab172",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/left-ovary.10d",
+      "sha256": "50f8cebaefea6186991ed0bbd8fb3fc71fc5c2f75a0e64cafd7f65b99aefdf8d",
+      "bytes": 5440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/left-pontocerebellar-tract.10d",
+      "sha256": "6b5b646486f88481e3b91f09c371515736ceffcf0583656c8853fa20941d9087",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/left-proximal-tibial-center.10d",
+      "sha256": "1bb2b8c2d22baf5d63fe2247ba3ca10bb9010a6b2100c2750dd19e6b73013b58",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/liver.10d",
+      "sha256": "ba5bb2ef2b182398e9a2cdf46e001bf76b5e88f61b6316fa9855d6c63fa4c601",
+      "bytes": 32192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/posterior-fossa.10d",
+      "sha256": "349f0cf4cd665aff8bf478513120b85392caea89aef9c107b3cf05f832e0ec08",
+      "bytes": 35072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/pulmonary-lobes.10d",
+      "sha256": "8e4a552932e0cea699eaefa84282baf86395d2d570284022d459b6c382c414e2",
+      "bytes": 80192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/right-cerebrum.10d",
+      "sha256": "ec076450c5053b80eb48f7dd327e2f72803490db4e92c4eed2e6d77b1c2404e5",
+      "bytes": 22656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/right-distal-femoral-center.10d",
+      "sha256": "45fa13f82478462c0108080316188e6dac201ff5876b9d04eb29ea88baca9d42",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/right-flexed-leg.10d",
+      "sha256": "016301b9370a3081f87801a97333efe0d1603304e8240dadb655653861ea2351",
+      "bytes": 15552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/right-lateral-ventricle.10d",
+      "sha256": "876cd29e267bdbd93ea96f7b99bc9592ccd8957f3e3950939ae535eea84e5a67",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/right-ovary.10d",
+      "sha256": "42ca803ac6c9d2bcf20755fb7b0335e3454c0ed75c450bc8c1865e06893cc5f0",
+      "bytes": 5440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/right-pontocerebellar-tract.10d",
+      "sha256": "73910f5792112971b9e4ce276e264a0efabc2621822881b701c1724b847e0282",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/export/right-proximal-tibial-center.10d",
+      "sha256": "acaf7aada02c0e068315c8ea96f404ef4c381f1b49b69153fce8f8dce7bb3fe8",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-female/source.vibe",
+      "sha256": "d5cb52c86eb8cd2aa0ca2aac67d5b2f415e9a71cd0d523ea62f2ad708158446d",
+      "bytes": 670103
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/aortopulmonary-arch.10d",
+      "sha256": "c7ec8d429b440060093a1597eabaac32e4f512e238956764d25b312e7bee29a6",
+      "bytes": 53760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/complete-stage.10d",
+      "sha256": "fa7e84db80db03fbb5f950913a25cc518c15bdccb1382d6beb95eca7083f94e5",
+      "bytes": 367424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/gastrointestinal.10d",
+      "sha256": "cc714533e5d81c9d8cd8d2f2d131ec31ff0abbf6d15bfbbbe355a92cd5ad63c3",
+      "bytes": 31936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/heart.10d",
+      "sha256": "b5fc857d803419e34913873aa34934f879dfbd6fd5cc6765a275dcb68f71a88e",
+      "bytes": 61888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/left-cerebrum.10d",
+      "sha256": "fae9b8c90562693b9f8674255408b9cd808251209bda19e915f97d7782ee1339",
+      "bytes": 21824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/left-distal-femoral-center.10d",
+      "sha256": "9c404cd368bbffdd2abda37ce7e0ff8d57df1e4c59cfff265b7323059c6155c8",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/left-flexed-leg.10d",
+      "sha256": "ba02dcd5b86347ad43ef1018e78755620068df8be699629e18c8d26f14eed4ac",
+      "bytes": 16064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/left-lateral-ventricle.10d",
+      "sha256": "914c3c47de7aa9fdf6544c7036d2ff28f3dba376790b3b7d8a47b0d5d49ab172",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/left-pontocerebellar-tract.10d",
+      "sha256": "6b5b646486f88481e3b91f09c371515736ceffcf0583656c8853fa20941d9087",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/left-proximal-tibial-center.10d",
+      "sha256": "1bb2b8c2d22baf5d63fe2247ba3ca10bb9010a6b2100c2750dd19e6b73013b58",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/left-testis.10d",
+      "sha256": "fa5289df1b2dd41dcc132aa32ef2409d0452e678b6298a2d2dc3161890051164",
+      "bytes": 4864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/liver.10d",
+      "sha256": "ba5bb2ef2b182398e9a2cdf46e001bf76b5e88f61b6316fa9855d6c63fa4c601",
+      "bytes": 32192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/posterior-fossa.10d",
+      "sha256": "349f0cf4cd665aff8bf478513120b85392caea89aef9c107b3cf05f832e0ec08",
+      "bytes": 35072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/pulmonary-lobes.10d",
+      "sha256": "8e4a552932e0cea699eaefa84282baf86395d2d570284022d459b6c382c414e2",
+      "bytes": 80192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/right-cerebrum.10d",
+      "sha256": "ec076450c5053b80eb48f7dd327e2f72803490db4e92c4eed2e6d77b1c2404e5",
+      "bytes": 22656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/right-distal-femoral-center.10d",
+      "sha256": "45fa13f82478462c0108080316188e6dac201ff5876b9d04eb29ea88baca9d42",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/right-flexed-leg.10d",
+      "sha256": "016301b9370a3081f87801a97333efe0d1603304e8240dadb655653861ea2351",
+      "bytes": 15552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/right-lateral-ventricle.10d",
+      "sha256": "876cd29e267bdbd93ea96f7b99bc9592ccd8957f3e3950939ae535eea84e5a67",
+      "bytes": 7744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/right-pontocerebellar-tract.10d",
+      "sha256": "73910f5792112971b9e4ce276e264a0efabc2621822881b701c1724b847e0282",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/right-proximal-tibial-center.10d",
+      "sha256": "acaf7aada02c0e068315c8ea96f404ef4c381f1b49b69153fce8f8dce7bb3fe8",
+      "bytes": 5696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/export/right-testis.10d",
+      "sha256": "3544bc397b5fb02b0452e2ec85ad8c08daa6f9475d354a6053c9bde3830bc7b0",
+      "bytes": 4864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/40-male/source.vibe",
+      "sha256": "beb029cebaf0b04f7b3b3658bc9b77d4580e0a9e94a2594b43d765bdc43de805",
+      "bytes": 661640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-airway/export/airway/control.json",
+      "sha256": "8a15429dd482bf06825062439073add20f9e35964b61ebf4e5b8b44dba39421f",
+      "bytes": 1457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-airway/export/airway.10d",
+      "sha256": "437ee2310d377bd0612456e5411e87048013565b81d6db7bf28ddb23cdc703b1",
+      "bytes": 274944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-airway/export/airway.sdfb",
+      "sha256": "f9fa180444dff5701718b91b54e5c9aed5f00cc94b27418bfb0d5a2ad38bc71a",
+      "bytes": 193600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-airway/source.vibe",
+      "sha256": "b136db3e4833a374761e63fbbb475f0d14b6e6708723bb3031013f30d0ab4c34",
+      "bytes": 654012
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-bowel/export/bowel/control.json",
+      "sha256": "07c312a36a1f4daf8ef9956cb43f77a28def2c0d03c2892105d9563edc218c4a",
+      "bytes": 1456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-bowel/export/bowel.10d",
+      "sha256": "7e066bf34c231b87783f8596c04f0b8890e833d646364b8e784dcf0f43873af8",
+      "bytes": 240576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-bowel/export/bowel.sdfb",
+      "sha256": "4b748daf9c6aa985c29724bbcd0e910ee8f21c00c7dd2fc23840d81042774f79",
+      "bytes": 207424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-bowel/source.vibe",
+      "sha256": "35eefd064381e36499356708df1da79d4abe9a84276927608cbfe9dc587928b7",
+      "bytes": 654010
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-csf/export/csf/control.json",
+      "sha256": "67d2571dc6ab5775360805d0f05afa51de476bd9d6ec690a3261f692cc4ad98d",
+      "bytes": 1456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-csf/export/csf.10d",
+      "sha256": "1744c61163a8bcbf1cc9fb1f3f60332e59f1a3fc9150f123c581418cfd4e2b01",
+      "bytes": 255232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-csf/export/csf.sdfb",
+      "sha256": "913ee6ce29155a101d6caae5fd9a25f6ee864b55e6ca42ac4d041dad39d3eed1",
+      "bytes": 218944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-csf/source.vibe",
+      "sha256": "4ef47ae194802623a3ff317eb66a2b698008493f7f9fc6ec2fab2c65f460b545",
+      "bytes": 654003
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-da-rot13/export/da/control.json",
+      "sha256": "759f2dac8266da99aa80de0c4cad1ac31a1e56b3464f5a16cc5b94dfd40d6d22",
+      "bytes": 1460
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-da-rot13/export/da.10d",
+      "sha256": "1d681de05d162bc62a9a1182247e46936357b70c2b52fe296d4972fe3d2681bc",
+      "bytes": 972096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-da-rot13/export/da.sdfb",
+      "sha256": "5d6d538b68b3f27a5951ed138fab7bd3cbde63f712516c34363b04e4abdda295",
+      "bytes": 917056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-da-rot13/source.vibe",
+      "sha256": "6e1fa6aa755e2b8381fc5688bf02301706c2df0e810fad5cdaf8495667285eb1",
+      "bytes": 656311
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-dv/export/dv/control.json",
+      "sha256": "e15120fc3329a35a982c648e8a545033c92d1f5d474c2c663d08d180c0114d64",
+      "bytes": 1459
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-dv/export/dv.10d",
+      "sha256": "8f936e15230825b7646e5862349ef8ca9f39cc9200186ad8a246ea83bb960d46",
+      "bytes": 730432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-dv/export/dv.sdfb",
+      "sha256": "f0995cff5d827e6ebef206922003bc41afafbd1f96a0ffdb170c8d8b3a8fea95",
+      "bytes": 697024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-dv/source.vibe",
+      "sha256": "f2a7503e6fb29e63236866c3b005a0d51c516ffd899f79822033bf23d0ee936a",
+      "bytes": 654060
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-fo/export/fo/control.json",
+      "sha256": "c0e0a7a6764e65cc523c1f5630bb7719fd0c9d217ed1fda607d457cbdc7b3f38",
+      "bytes": 1460
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-fo/export/fo.10d",
+      "sha256": "5eb904993dfc935699649a53174485679cfce51ce49356cae486c341c80a3ff0",
+      "bytes": 543552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-fo/export/fo.sdfb",
+      "sha256": "a9d50ccc01d7f9e9cec09b5244a968527a016b50039e6c9476da7b226114c4b6",
+      "bytes": 480448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native-f/fields-fo/source.vibe",
+      "sha256": "1475972f44ce44506c82e41bad3a2dd6b928fe356e4e9a904a96af850a73cd65",
+      "bytes": 654058
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native_cap.py",
+      "sha256": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683",
+      "bytes": 6566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/native_pipeline.py",
+      "sha256": "420951b6d0f5d9628cdabe27f342a760f3574d52939bd48b7bd36733e26bbf00",
+      "bytes": 16927
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/profiles.py",
+      "sha256": "742a996b4b1e678081d2ad446dec0d8e151c38efc340923266ba3f90604056ef",
+      "bytes": 7556
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/release.py",
+      "sha256": "efe1d0065b4ad7da7dd1e03e51dfd108450f1a993915158baa105554c5fa4076",
+      "bytes": 10934
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/semantics.py",
+      "sha256": "89ba0df8d123d2ec5483c8ce7becff0fbab76fb5270eae186642ecfec4c25e5b",
+      "bytes": 13573
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/shunts.py",
+      "sha256": "9467da4f656b819067631f4c2e13e72df97af49a27055e13baa4164ffdf7fa1d",
+      "bytes": 9439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/whole.py",
+      "sha256": "ea0a80968e3cbe982f1c326ec569960d9fad38be40f925c27143891181e2fcec",
+      "bytes": 1242
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/canonical/native-target-and-plane-qualification.json",
+      "sha256": "338b819fcf763131a6cfff254a5f167e4ed1a6d3c91ae628c0d8f3d06f9e4047",
+      "bytes": 25314
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/fetal-late-ga28-ga40-complete-r3/selection.json",
+      "sha256": "7d9bd335a11c20b991b7b09f72005b9ebadccf93680d6fae831695267a58e288",
+      "bytes": 8957
+    }
+  ]
+}
